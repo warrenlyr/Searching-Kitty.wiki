@@ -27,7 +27,7 @@ Due to time constraints and the labor we can use at the moment, we will sacrific
 
 ### 2.1 Three-Tier Architecture
 
-<img src=".\images\Architecture Diagram.png" height="450" />
+<img src="https://github.com/warrenlyr/CSS566-Final-Project/assets/29391926/eb234201-98cd-495e-9377-a94bfa01b013" height="450" />
 
 #### Client Tier
 
@@ -66,15 +66,16 @@ Key responsibilities of the data tier include:
 
 ### 2.2 UML Diagram
 
-<img src=".\images\UML Diagram.jpg" height="450" />
+<img src="https://github.com/warrenlyr/CSS566-Final-Project/assets/29391926/d14cacc4-edd1-4fe4-9316-9fd48e2f03fe" height="450" />
+
 
 ### 2.3 Packages Diagram
 
-<img src=".\images\Packages Diagram.jpg"/>
+![Packages Diagram](https://github.com/warrenlyr/CSS566-Final-Project/assets/29391926/23ed89a3-2816-4533-bde0-160839f26432)
 
 ### 2.4 Classes Diagram
 
-<img src=".\images\Classes Diagram.jpg"/>
+![Classes Diagram](https://github.com/warrenlyr/CSS566-Final-Project/assets/29391926/95c9f0ec-da93-4eb8-9958-e1bc248d3f26)
 
 ### 2.5 Integration with other systems
 

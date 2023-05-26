@@ -29,7 +29,7 @@ An important aspect of announcing the game to users is ensuring that the rollout
 
 Our project aims to develop a word-search game using Python, the flask framework for the backend, React for the front-end, and MongoDB as the database. The game will provide an interactive and engaging experience for users, allowing them to participate in a word-search puzzle that is a mix of Wordle and traditional paper word-search games. Users will be able to see their daily progress, and compare their scores with other players. The scope of this Quality Assurance (QA) document is to outline the testing activities and ensure the successful implementation of the project.
 
-<img src=".\images\Word Search Game.png"/>
+![Word Search Game](https://github.com/warrenlyr/CSS566-Final-Project/assets/29391926/48f4b93f-52af-4ae7-8b38-bdd225bd7960)
 
 ## 2. Quality Assurance Methodology
 
@@ -37,7 +37,7 @@ Our Quality Assurance plan is to enhance the overall quality and reliability of 
 
 Adopting these practices will minimize deployment issues during the product roll-out. By achieving these key results, the aim is to ensure a robust and stable website that delivers a seamless user experience while maintaining a high level of reliability.
 
-<img src=".\images\High-level view of QA test plan.png"/>
+![High-level view of QA test plan](https://github.com/warrenlyr/CSS566-Final-Project/assets/29391926/1cc58675-4dd3-4399-8d4d-f281fb56ae55)
 
 ### 2.1 **Coding Guidelines and Code Reviews**
 
@@ -99,7 +99,7 @@ The client tier consists of a web-based user interface that allows users to inte
 
 During the test setup, we shall utilize Jest's capabilities to define a set of test suites and individual test cases. Test suites are organized collections that are scoped to similar activities. Test cases represent specific scenarios for evaluation. An important part of setting up tests is ensuring that we have adequate assertion density. Ideally, there should be a 1-to-1 mapping between a test case and a product requirement.
 
-<img src=".\images\example of a jest test.png"/>
+![example of a jest test](https://github.com/warrenlyr/CSS566-Final-Project/assets/29391926/2010a659-ae6f-4973-9b92-0dd45e0e04d2)
 
 ### 2.3 Backend (Server Side) QA Methodology
 
@@ -207,7 +207,7 @@ Here are the main features of the Word Search game that we will focus on during 
 
 ## **6**. Test Schedule
 
-<img src=".\images\test process.png" height="600" />
+![test process](https://github.com/warrenlyr/CSS566-Final-Project/assets/29391926/92ae269c-8671-448e-a46e-64fa7593c5fc)
 
 In order to ensure the smooth and efficient execution of the testing phase, it is imperative to establish a comprehensive test schedule. This task entails close collaboration with the development team to synchronize the testing activities with the project's overall timeline and milestones.
 

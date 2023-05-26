@@ -4,32 +4,6 @@ Current API version: v0
 
 API endpoints prefix: `/api/<api_version>`
 
-**Table of Contents**
-
-- [[Status Code](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#status-code)](#status-code)
-- [[Public/Common](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#publiccommon)](#publiccommon)
-  - [[Get API status](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#get-api-status)](#get-api-status)
-- [[Authorization](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#authorization)](#authorization)
-  - [[Login](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#login)](#login)
-  - [[Register](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#register)](#register)
-  - [[Logout](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#logout)](#logout)
-- [[User Account](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#user-account)](#user-account)
-  - [[Profile (Login Required)](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#profile-login-required)](#profile-login-required)
-  - [[User Game History](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#user-game-history)](#user-game-history)
-  - [[Delete Account (Login Required)](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#delete-account-login-required)](#delete-account-login-required)
-- [[Game](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#game)](#game)
-  - [[Get a Normal Game](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#get-a-normal-game)](#get-a-normal-game)
-  - [[Get Today's Reward Game](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#get-todays-reward-game)](#get-todays-reward-game)
-  - [[Get Game Key](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#get-game-key)](#get-game-key)
-  - [[Finish a Game](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#finish-a-game)](#finish-a-game)
-  - [[Design a Puzzle](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#design-a-puzzle)](#design-a-puzzle)
-  - [[Confirm a Designed Puzzle](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#confirm-a-designed-puzzle)](#confirm-a-designed-puzzle)
-- [[Leaderboards](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#leaderboards)](#leaderboards)
-  - [[Share Score](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#share-score)](#share-score)
-  - [[Get Leaderboard of A Game](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#get-leaderboard-of-a-game)](#get-leaderboard-of-a-game)
-  - [[Get Leaderboard For Landing Page](https://github.com/warrenlyr/CSS566-Final-Project/wiki/_new#get-leaderboard-for-landing-page)](#get-leaderboard-for-landing-page)
-
-
 ## Status Code
 
 For more detailed information, see https://developer.mozilla.org/en-US/docs/Web/HTTP/Status

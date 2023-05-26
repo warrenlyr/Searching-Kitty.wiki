@@ -1,5 +1,3 @@
-# Software Design Document
-
 CSS 566 Software Management
 
 Spring 2023, University of Washington Bothell

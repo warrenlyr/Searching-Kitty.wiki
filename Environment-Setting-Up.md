@@ -1,14 +1,14 @@
 The application consists of a frontend, backend, and database, all of them should be running at the same time so the application can be executed correctly. The different parts can be set up manually.
 
-## Requirements
+# Requirements
 
 <img src="https://img.shields.io/badge/python-3.10+-blue.svg">![Flask](https://img.shields.io/badge/flask-2.3.2-orange)![Node.js](https://img.shields.io/badge/node.js-18.16.0-brightgreen.svg)
 
-## Frontend
+# Frontend
 
 The frontend is built using `Node.js`, currently actively tested with `version 18.16`. The simple manual setup requires the following steps.
 
-### 1. Download and Install Node.js
+## 1. Download and Install Node.js
 
 Download link: https://nodejs.org/en, use the "Recommended For Most Users" version.
 
@@ -18,7 +18,7 @@ To validate the installation, open a terminal and type `node -v`, you'll see the
 
 ![NodeJS Version Check](https://github.com/warrenlyr/CSS566-Final-Project/assets/29391926/be934b73-974a-4f72-be54-ad2e463d9a39)
 
-### 2. Install Required Dependencies
+## 2. Install Required Dependencies
 
 Same commands for Windows, MacOS, and Linux.
 
@@ -34,7 +34,7 @@ cd src/client
 npm install
 ```
 
-### 3. Start the NodeJS Client
+## 3. Start the NodeJS Client
 
 Once all dependencies are installed without error, start the frontend Node.js client with either of the commands:
 
@@ -50,11 +50,11 @@ Wait for the client to be started. Once all services are started, a new page wil
 
 ![Client](https://github.com/warrenlyr/CSS566-Final-Project/assets/29391926/0f5ce6f3-a658-423f-b874-4edb8c4d5268)
 
-## Backend
+# Backend
 
 The backend is built using pure `Python` and its popular microframework `Flask`, currently actively tested with `Python 3.11` and `Python 3.10`, and `Flask 2.3.2`. The simple manual setup requires the following steps.
 
-### 1. Download and Install Python
+## 1. Download and Install Python
 
 Download Link: https://www.python.org/downloads/, please select the newest version of either 3.11 or 3.10, then select a installer based on your OS (e.g. Windows installer (64-bit) for Windows, and macOS 64-bit universal2 installer for MacOS).
 
@@ -88,7 +88,7 @@ You'll see the version number if Python is installed correctly.
 
 ![Python Version](https://github.com/warrenlyr/CSS566-Final-Project/assets/29391926/6f5f66a6-3a71-443e-91c3-864a4493f2f3)
 
-### 2. Install Virtual Environment (Recommended But Not Required)
+## 2. Install Virtual Environment (Recommended But Not Required)
 
 First, navigate to the project folder in the terminal. e.g. `<Your Local Path>/CSS566-Final-Project/`.
 
@@ -119,7 +119,7 @@ source ./venv/bin/activate
 
 For more information, see https://docs.python.org/3/tutorial/venv.html.
 
-### 3. Install Required Packages
+## 3. Install Required Packages
 
 First, please make sure you have the `requirements.txt` in the src folder.
 
@@ -133,7 +133,7 @@ Windows/MacOS/Linux
 pip install -r requirements.txt
 ```
 
-### 4. Start the Flask Server
+## 4. Start the Flask Server
 
 Once all packages are installed and you are still in the src folder, type the following command to start the Flask application:
 
@@ -155,7 +155,7 @@ You should see something as shown in the image below indicating that the Flask a
 
 Now navigate to http://127.0.0.1:5000/ in your browser, you'll see a webpage without error if the Flask application is running correctly.
 
-## Database
+# Database
 
 Our project utilizes MongoDB as the primary database solution.
 

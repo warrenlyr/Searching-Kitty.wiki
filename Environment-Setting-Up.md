@@ -2,7 +2,7 @@ The application consists of a frontend, backend, and database, all of them shoul
 
 ## Requirements
 
-<img src="https://img.shields.io/badge/python-3.10+-blue.svg">  ![Flask](https://img.shields.io/badge/flask-2.3.2-orange)  ![Node.js](https://img.shields.io/badge/node.js-18.16.0-brightgreen.svg)
+<img src="https://img.shields.io/badge/python-3.10+-blue.svg">  ![Flask](https://img.shields.io/badge/flask-2.3.2-orange)  ![Node.js](https://img.shields.io/badge/node.js-18.16.0-brightgreen.svg)  ![MongoDB](https://img.shields.io/badge/MongoDB-Cloud-green)
 
 ## Frontend
 

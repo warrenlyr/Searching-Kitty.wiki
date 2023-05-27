@@ -166,3 +166,16 @@ We interface with our Atlas database through the MongoDB Python connector within
 For instructions on how to connect to a MongoDB database, please refer to this link: https://www.mongodb.com/try/download/compass.
 
 While we utilize the cloud-based MongoDB Atlas, you may also choose to install MongoDB on your local system if it better suits your needs. The official documentation for this process can be found here: https://www.mongodb.com/try/download/community-kubernetes-operator.
+
+## Environment Variables
+
+To successfully compile this project, certain environment variables are required. You have the option to create a `.env` file, which should be placed within the `/src` directory. This file should contain all the necessary variables, and will be automatically loaded by the Flask application upon startup. Alternatively, if you prefer, you can pre-load these variables into your environment using any method you find convenient prior to launching the Flask application.
+```bash
+FLASK_SECRET_KEY="your flask secret key"
+FLASK_ENV="development when testing locally, production when deploy"
+JWT_SECRET_KEY="secret key for JWT"
+MONGODB_USERNAME = "your MongoDB username"
+MONGODB_PASSWORD = "your MongoDB password"
+MONGODB_HOST = "your MongoDB host URI"
+MONGODB_DB_NAME_TEST = "your MongoDB database name"
+```
